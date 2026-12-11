@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marcos R Moraes (Maromo) - Professor & Desenvolvedor</title>
+    <title>Marcos R Moraes (Maromo) - Professor &amp; Desenvolvedor</title>
     <link rel="icon" href="img/favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,159 +15,312 @@
 </head>
 
 <body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">MAROMO<span class="dot">.</span></a>
-            <button class="menu-toggle" id="menuToggle">
-                MENU <i class="fas fa-bars"></i>
-            </button>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#hero">Início</a></li>
-                <li><a href="#about">Sobre</a></li>
-                <li><a href="#skills">Habilidades</a></li>
-                <li><a href="#portfolio">Portfólio</a></li>
-                <li><a href="#contact">Contato</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="container hero-container">
-            <div class="hero-text">
-                <span class="greeting">Olá, eu sou o Marcos,</span>
-                <h1 class="main-title">PROFESSOR<br>& DEV</h1>
-                <p class="hero-description">
-                    Transformando conhecimento em código e estudantes em profissionais.
-                    Mestre em Educação e Especialista em Sistemas de Informação.
-                </p>
-                <a href="#contact" class="btn btn-pill">FALE COMIGO <i class="fas fa-arrow-right"></i></a>
-            </div>
-            <div class="hero-image-container">
-                <div class="image-arch">
-                    <img src="img/maromo_new.png" alt="Marcos R Moraes">
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="skills" class="stats-section">
-        <div class="container">
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <span class="stat-number">25+</span>
-                    <span class="stat-label">Anos de Experiência</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">98%</span>
-                    <span class="stat-label">Java & C</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">95%</span>
-                    <span class="stat-label">Spring Boot</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">100%</span>
-                    <span class="stat-label">Ensino & Didática</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <div class="container">
-            <div class="about-content">
-                <h2 class="section-heading">UMA ABORDAGEM<br>EDUCACIONAL</h2>
-                <div class="about-text-block">
-                    <p class="quote">
-                        "A verdadeira Educação integra o saber formal com as lições da vida."
-                    </p>
-                    <p>
-                        Como professor e desenvolvedor, minha missão é aplicar inovações tecnológicas ao
-                        processo educacional.
-                        Atuo no ensino Técnico, Tecnológico e de Engenharia, preparando a próxima geração de
-                        devs.
-                    </p>
-
-                    <div class="education-mini-list">
-                        <div class="edu-item">
-                            <span class="edu-year">2009</span>
-                            <div class="edu-info">
-                                <strong>Mestre em Educação</strong>
-                                <span>Unisal</span>
-                            </div>
-                        </div>
-                        <div class="edu-item">
-                            <span class="edu-year">2005</span>
-                            <div class="edu-info">
-                                <strong>Esp. Sistemas de Informação</strong>
-                                <span>UFLA</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio-section">
-        <div class="container">
-            <h2 class="section-heading">PROJETOS & LIVROS</h2>
-
-            <!-- Static Portfolio Items -->
-            <div class="portfolio-grid">
-                <div class="portfolio-card">
-                    <div class="card-image">
-                        <img src="img/portfolio/portfolio02.png" alt="Livro Java">
-                    </div>
-                    <div class="card-info">
-                        <h3>Desmistificando Java</h3>
-                        <p>Livro: Uma Abordagem Prática</p>
-                        <a href="https://hotmart.com/pt-br/marketplace/produtos/desmistificando-java/K90539043C"
-                            target="_blank" class="link-arrow">Ver Mais <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                <div class="portfolio-card">
-                    <div class="card-image">
-                        <img src="img/portfolio/portfolio03.png" alt="Livro Algoritmos">
-                    </div>
-                    <div class="card-info">
-                        <h3>Fundamentos</h3>
-                        <p>Livro: Lógica e Programação</p>
-                        <a href="https://github.com/maromo71/algoritmos/blob/master/apostilas/Livro_Fundamentos_Programacao.pdf"
-                            target="_blank" class="link-arrow">Ver Mais <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Dynamic GitHub Projects -->
-            <div class="github-section">
-                <h3>Repositórios GitHub</h3>
-                <ul id="projects" class="project-list-simple">
-                    <!-- Populated by main.js -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegação principal">
+            <div class="container nav-container">
+                <a href="#hero" class="logo" aria-label="Maromo - Início">MAROMO<span class="dot" aria-hidden="true">.</span></a>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu"
+                    aria-label="Abrir menu de navegação">
+                    <span class="menu-toggle-label">MENU</span>
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#skills">Habilidades</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contact">Contato</a></li>
                 </ul>
             </div>
-        </div>
-    </section>
+        </nav>
+    </header>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <div class="contact-wrapper">
-                <div class="contact-text">
-                    <h2>VAMOS CONVERSAR?</h2>
-                    <p>Estou disponível para palestras, aulas e projetos de desenvolvimento.</p>
+    <main id="main-content" tabindex="-1">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section" aria-labelledby="hero-title">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <span class="greeting">Olá, eu sou o Marcos,</span>
+                    <h1 id="hero-title" class="main-title">PROFESSOR<br>&amp; DEV</h1>
+                    <p class="hero-description">
+                        Transformando conhecimento em código e estudantes em profissionais.
+                        Mestre em Educação e Especialista em Sistemas de Informação.
+                    </p>
+                    <a href="#contact" class="btn btn-pill">
+                        FALE COMIGO <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
                 </div>
-                <div class="contact-links">
-                    <a href="mailto:memaromo@outlook.com" class="contact-link">memaromo@outlook.com</a>
-                    <a href="https://maromo71.github.io/" target="_blank" class="contact-link">maromo71.github.io</a>
-                    <span class="contact-link">Mogi Mirim, SP</span>
+                <div class="hero-image-container">
+                    <div class="image-arch">
+                        <img src="img/maromo_new.png" alt="Retrato de Marcos R Moraes">
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Stats / Skills Section -->
+        <section id="skills" class="stats-section" aria-label="Experiência e principais tecnologias">
+            <div class="container">
+                <ul class="stats-grid">
+                    <li class="stat-item">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Anos de Experiência</span>
+                    </li>
+                    <li class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Java &amp; C</span>
+                    </li>
+                    <li class="stat-item">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Spring Boot</span>
+                    </li>
+                    <li class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Ensino &amp; Didática</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="about-content">
+                    <h2 id="about-heading" class="section-heading">UMA ABORDAGEM<br>EDUCACIONAL</h2>
+                    <div class="about-text-block">
+                        <blockquote class="quote">
+                            "A verdadeira Educação integra o saber formal com as lições da vida."
+                        </blockquote>
+                        <p class="about-paragraph">
+                            Como professor e desenvolvedor, minha missão é aplicar inovações tecnológicas ao
+                            processo educacional.
+                            Atuo no ensino Técnico, Tecnológico e de Engenharia, preparando a próxima geração de
+                            devs.
+                        </p>
+
+                        <ul class="education-mini-list" aria-label="Formação acadêmica">
+                            <li class="edu-item">
+                                <span class="edu-year">2009</span>
+                                <div class="edu-info">
+                                    <strong>Mestre em Educação</strong>
+                                    <span>Unisal</span>
+                                </div>
+                            </li>
+                            <li class="edu-item">
+                                <span class="edu-year">2005</span>
+                                <div class="edu-info">
+                                    <strong>Esp. Sistemas de Informação</strong>
+                                    <span>UFLA</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section" aria-labelledby="portfolio-heading">
+            <div class="container">
+                <h2 id="portfolio-heading" class="section-heading">PROJETOS &amp; LIVROS</h2>
+
+                <!-- Static Portfolio Items -->
+                <div class="portfolio-grid">
+                    <article class="portfolio-card">
+                        <div class="card-image">
+                            <img src="img/portfolio/portfolio02.png" alt="Capa do livro Desmistificando Java">
+                        </div>
+                        <div class="card-info">
+                            <h3>Desmistificando Java</h3>
+                            <p>Livro: Uma Abordagem Prática</p>
+                            <a href="https://hotmart.com/pt-br/marketplace/produtos/desmistificando-java/K90539043C"
+                                target="_blank" rel="noopener noreferrer" class="link-arrow"
+                                aria-label="Ver mais sobre o livro Desmistificando Java (abre em nova aba)">
+                                Ver Mais <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="card-image">
+                            <img src="img/portfolio/portfolio03.png"
+                                alt="Arte de Fundamentos da Lógica e Programação">
+                        </div>
+                        <div class="card-info">
+                            <h3>Lógica e Programação</h3>
+                            <p>Repositório: Aulas, Desafios e Fluxogramas</p>
+                            <a href="https://github.com/maromo71/algoritmos" target="_blank" rel="noopener noreferrer"
+                                class="link-arrow"
+                                aria-label="Ver repositório de Lógica e Programação no GitHub (abre em nova aba)">
+                                Ver Repositório <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Dynamic GitHub Projects -->
+                <div class="github-section">
+                    <div class="github-header">
+                        <h3>Repositórios Mais Populares</h3>
+                        <a href="https://github.com/maromo71?tab=repositories&amp;sort=stargazers" target="_blank"
+                            rel="noopener noreferrer" class="link-arrow">
+                            Ver todos no GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <ul id="projects" class="project-list-simple" aria-live="polite">
+                        <li>
+                            <a href="https://github.com/maromo71/maromo71.github.io" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+                                <div class="project-info">
+                                    <div class="project-title-row">
+                                        <strong class="project-name">maromo71.github.io</strong>
+                                        <span class="project-lang">HTML</span>
+                                    </div>
+                                    <span class="project-desc">Portal pessoal e portfólio open source</span>
+                                </div>
+                                <div class="project-metrics">
+                                    <span class="project-stat">
+                                        <i class="fas fa-code-branch" aria-hidden="true"></i>
+                                        <span>4</span>
+                                        <span class="sr-only"> forks</span>
+                                    </span>
+                                    <span class="project-stat project-stars">
+                                        <i class="fas fa-star" aria-hidden="true"></i>
+                                        <span>28</span>
+                                        <span class="sr-only"> estrelas</span>
+                                    </span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/maromo71/sispython" target="_blank" rel="noopener noreferrer"
+                                class="project-link">
+                                <div class="project-info">
+                                    <div class="project-title-row">
+                                        <strong class="project-name">sispython</strong>
+                                        <span class="project-lang">Rust</span>
+                                    </div>
+                                    <span class="project-desc">LogicKiosk: plataforma gamificada para ensino de lógica e
+                                        algoritmos em Python (Tauri, Rust &amp; React)</span>
+                                </div>
+                                <div class="project-metrics">
+                                    <span class="project-stat">
+                                        <i class="fas fa-code-branch" aria-hidden="true"></i>
+                                        <span>3</span>
+                                        <span class="sr-only"> forks</span>
+                                    </span>
+                                    <span class="project-stat project-stars">
+                                        <i class="fas fa-star" aria-hidden="true"></i>
+                                        <span>10</span>
+                                        <span class="sr-only"> estrelas</span>
+                                    </span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/maromo71/treinamento" target="_blank" rel="noopener noreferrer"
+                                class="project-link">
+                                <div class="project-info">
+                                    <div class="project-title-row">
+                                        <strong class="project-name">treinamento</strong>
+                                        <span class="project-lang">Python</span>
+                                    </div>
+                                    <span class="project-desc">Material de apoio, apostilas e cadernos práticos para
+                                        treinamentos em Python</span>
+                                </div>
+                                <div class="project-metrics">
+                                    <span class="project-stat project-stars">
+                                        <i class="fas fa-star" aria-hidden="true"></i>
+                                        <span>4</span>
+                                        <span class="sr-only"> estrelas</span>
+                                    </span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/maromo71/eminfojava" target="_blank" rel="noopener noreferrer"
+                                class="project-link">
+                                <div class="project-info">
+                                    <div class="project-title-row">
+                                        <strong class="project-name">eminfojava</strong>
+                                        <span class="project-lang">Java</span>
+                                    </div>
+                                    <span class="project-desc">Repositório Java para o 2Eminfo</span>
+                                </div>
+                                <div class="project-metrics">
+                                    <span class="project-stat project-stars">
+                                        <i class="fas fa-star" aria-hidden="true"></i>
+                                        <span>3</span>
+                                        <span class="sr-only"> estrelas</span>
+                                    </span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/maromo71/eminfophp" target="_blank" rel="noopener noreferrer"
+                                class="project-link">
+                                <div class="project-info">
+                                    <div class="project-title-row">
+                                        <strong class="project-name">eminfophp</strong>
+                                        <span class="project-lang">PHP</span>
+                                    </div>
+                                    <span class="project-desc">Exemplos, sessões e atividades de desenvolvimento web em
+                                        PHP</span>
+                                </div>
+                                <div class="project-metrics">
+                                    <span class="project-stat project-stars">
+                                        <i class="fas fa-star" aria-hidden="true"></i>
+                                        <span>3</span>
+                                        <span class="sr-only"> estrelas</span>
+                                    </span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/maromo71/phppdo" target="_blank" rel="noopener noreferrer"
+                                class="project-link">
+                                <div class="project-info">
+                                    <div class="project-title-row">
+                                        <strong class="project-name">phppdo</strong>
+                                        <span class="project-lang">PHP</span>
+                                    </div>
+                                    <span class="project-desc">Práticas de CRUD e conexão com banco de dados usando PHP
+                                        PDO</span>
+                                </div>
+                                <div class="project-metrics">
+                                    <span class="project-stat project-stars">
+                                        <i class="fas fa-star" aria-hidden="true"></i>
+                                        <span>3</span>
+                                        <span class="sr-only"> estrelas</span>
+                                    </span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-text">
+                        <h2 id="contact-heading">VAMOS CONVERSAR?</h2>
+                        <p>Estou disponível para palestras, aulas e projetos de desenvolvimento.</p>
+                    </div>
+                    <div class="contact-links">
+                        <a href="mailto:memaromo@outlook.com" class="contact-link">memaromo@outlook.com</a>
+                        <a href="https://maromo71.github.io/" target="_blank" rel="noopener noreferrer"
+                            class="contact-link">maromo71.github.io</a>
+                        <span class="contact-location">Mogi Mirim, SP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <div class="container">
@@ -177,22 +330,6 @@
 
     <!-- Scripts -->
     <script src="js/main.js"></script>
-    <script>
-        // Simple Menu Toggle
-        const menuToggle = document.getElementById('menuToggle');
-        const navMenu = document.getElementById('navMenu');
-
-        menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-        });
-
-        // Close menu when clicking a link
-        document.querySelectorAll('.nav-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                navMenu.classList.remove('active');
-            });
-        });
-    </script>
 </body>
 
 </html>
